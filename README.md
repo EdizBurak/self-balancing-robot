@@ -4,8 +4,6 @@
 
 Ters sarkaç prensibiyle iki tekerlek üzerinde dengede durmayı hedefleyen robot. Kırıkkale Üniversitesi Elektrik-Elektronik Mühendisliği bitirme projem olarak bir ekip arkadaşımla birlikte tasarlayıp ürettik.
 
-Danışman: Dr. Öğr. Üyesi Ata Sevinç
-
 ## Özellikler
 
 - **Açı ölçümü:** MPU6050 ivmeölçer ve jiroskop verisi, tamamlayıcı filtreyle birleştirilir (%98 jiroskop, %2 ivmeölçer)
